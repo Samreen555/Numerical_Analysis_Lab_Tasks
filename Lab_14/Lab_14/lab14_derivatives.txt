@@ -1,0 +1,7 @@
+Newton's Law of Cooling / Heating
+ODE: dT/dt = -k(T - Ta)
+
+Derivative 1: 2.5 - 0.1*T
+Derivative 2: 0.01*T - 0.25
+Derivative 3: 0.025 - 0.001*T
+Derivative 4: 0.0001*T - 0.0025
