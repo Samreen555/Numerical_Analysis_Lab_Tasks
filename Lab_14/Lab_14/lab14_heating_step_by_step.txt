@@ -1,0 +1,370 @@
+HEATING - DETAILED TAYLOR SERIES CALCULATIONS
+=================================================================
+
+STEP SIZE CALCULATION
+
+h = (Ending Time - Starting Time) / Number of Steps
+h = (10.0 - 0.0) / 10
+h = 1.00000000
+
+
+=================================================================
+STEP 1
+=================================================================
+
+Current Time = -1.00000000
+Next Time = 1.00000000
+Step Size h = 1.00000000
+Previous Temperature = 20.0000000000
+
+SUCCESSIVE DERIVATIVE VALUES
+
+T^(1) = 6.0000000000
+T^(2) = -0.6000000000
+T^(3) = 0.0600000000
+T^(4) = -0.0060000000
+
+TAYLOR SERIES TERMS
+
+Term 1 = 6.000000000000
+Term 2 = -0.300000000000
+Term 3 = 0.010000000000
+Term 4 = -0.000250000000
+
+Total Increment = 5.709750000000
+
+TAYLOR APPROXIMATION
+T(next) = 20.0000000000 + 5.709750000000
+T(next) = 25.7097500000
+
+ANALYTICAL SOLUTION
+T(next) = 25.7097549178
+
+ERROR ANALYSIS
+Absolute Error = 0.000004917842
+Relative Error = 0.00001913%
+
+=================================================================
+STEP 2
+=================================================================
+
+Current Time = 0.00000000
+Next Time = 2.00000000
+Step Size h = 1.00000000
+Previous Temperature = 25.7097500000
+
+SUCCESSIVE DERIVATIVE VALUES
+
+T^(1) = 5.4290250000
+T^(2) = -0.5429025000
+T^(3) = 0.0542902500
+T^(4) = -0.0054290250
+
+TAYLOR SERIES TERMS
+
+Term 1 = 5.429025000000
+Term 2 = -0.271451250000
+Term 3 = 0.009048375000
+Term 4 = -0.000226209375
+
+Total Increment = 5.166395915625
+
+TAYLOR APPROXIMATION
+T(next) = 25.7097500000 + 5.166395915625
+T(next) = 30.8761459156
+
+ANALYTICAL SOLUTION
+T(next) = 30.8761548153
+
+ERROR ANALYSIS
+Absolute Error = 0.000008899696
+Relative Error = 0.00002882%
+
+=================================================================
+STEP 3
+=================================================================
+
+Current Time = 1.00000000
+Next Time = 3.00000000
+Step Size h = 1.00000000
+Previous Temperature = 30.8761459156
+
+SUCCESSIVE DERIVATIVE VALUES
+
+T^(1) = 4.9123854084
+T^(2) = -0.4912385408
+T^(3) = 0.0491238541
+T^(4) = -0.0049123854
+
+TAYLOR SERIES TERMS
+
+Term 1 = 4.912385408437
+Term 2 = -0.245619270422
+Term 3 = 0.008187309014
+Term 4 = -0.000204682725
+
+Total Increment = 4.674748764304
+
+TAYLOR APPROXIMATION
+T(next) = 30.8761459156 + 4.674748764304
+T(next) = 35.5508946799
+
+ANALYTICAL SOLUTION
+T(next) = 35.5509067591
+
+ERROR ANALYSIS
+Absolute Error = 0.000012079168
+Relative Error = 0.00003398%
+
+=================================================================
+STEP 4
+=================================================================
+
+Current Time = 2.00000000
+Next Time = 4.00000000
+Step Size h = 1.00000000
+Previous Temperature = 35.5508946799
+
+SUCCESSIVE DERIVATIVE VALUES
+
+T^(1) = 4.4449105320
+T^(2) = -0.4444910532
+T^(3) = 0.0444491053
+T^(4) = -0.0044449105
+
+TAYLOR SERIES TERMS
+
+Term 1 = 4.444910532007
+Term 2 = -0.222245526600
+Term 3 = 0.007408184220
+Term 4 = -0.000185204606
+
+Total Increment = 4.229887985021
+
+TAYLOR APPROXIMATION
+T(next) = 35.5508946799 + 4.229887985021
+T(next) = 39.7807826650
+
+ANALYTICAL SOLUTION
+T(next) = 39.7807972379
+
+ERROR ANALYSIS
+Absolute Error = 0.000014572911
+Relative Error = 0.00003663%
+
+=================================================================
+STEP 5
+=================================================================
+
+Current Time = 3.00000000
+Next Time = 5.00000000
+Step Size h = 1.00000000
+Previous Temperature = 39.7807826650
+
+SUCCESSIVE DERIVATIVE VALUES
+
+T^(1) = 4.0219217335
+T^(2) = -0.4021921734
+T^(3) = 0.0402192173
+T^(4) = -0.0040219217
+
+TAYLOR SERIES TERMS
+
+Term 1 = 4.021921733505
+Term 2 = -0.201096086675
+Term 3 = 0.006703202889
+Term 4 = -0.000167580072
+
+Total Increment = 3.827361269647
+
+TAYLOR APPROXIMATION
+T(next) = 39.7807826650 + 3.827361269647
+T(next) = 43.6081439346
+
+ANALYTICAL SOLUTION
+T(next) = 43.6081604172
+
+ERROR ANALYSIS
+Absolute Error = 0.000016482645
+Relative Error = 0.00003780%
+
+=================================================================
+STEP 6
+=================================================================
+
+Current Time = 4.00000000
+Next Time = 6.00000000
+Step Size h = 1.00000000
+Previous Temperature = 43.6081439346
+
+SUCCESSIVE DERIVATIVE VALUES
+
+T^(1) = 3.6391856065
+T^(2) = -0.3639185607
+T^(3) = 0.0363918561
+T^(4) = -0.0036391856
+
+TAYLOR SERIES TERMS
+
+Term 1 = 3.639185606540
+Term 2 = -0.181959280327
+Term 3 = 0.006065309344
+Term 4 = -0.000151632734
+
+Total Increment = 3.463140002824
+
+TAYLOR APPROXIMATION
+T(next) = 43.6081439346 + 3.463140002824
+T(next) = 47.0712839374
+
+ANALYTICAL SOLUTION
+T(next) = 47.0713018344
+
+ERROR ANALYSIS
+Absolute Error = 0.000017896937
+Relative Error = 0.00003802%
+
+=================================================================
+STEP 7
+=================================================================
+
+Current Time = 5.00000000
+Next Time = 7.00000000
+Step Size h = 1.00000000
+Previous Temperature = 47.0712839374
+
+SUCCESSIVE DERIVATIVE VALUES
+
+T^(1) = 3.2928716063
+T^(2) = -0.3292871606
+T^(3) = 0.0329287161
+T^(4) = -0.0032928716
+
+TAYLOR SERIES TERMS
+
+Term 1 = 3.292871606258
+Term 2 = -0.164643580313
+Term 3 = 0.005488119344
+Term 4 = -0.000137202984
+
+Total Increment = 3.133578942305
+
+TAYLOR APPROXIMATION
+T(next) = 47.0712839374 + 3.133578942305
+T(next) = 50.2048628797
+
+ANALYTICAL SOLUTION
+T(next) = 50.2048817725
+
+ERROR ANALYSIS
+Absolute Error = 0.000018892789
+Relative Error = 0.00003763%
+
+=================================================================
+STEP 8
+=================================================================
+
+Current Time = 6.00000000
+Next Time = 8.00000000
+Step Size h = 1.00000000
+Previous Temperature = 50.2048628797
+
+SUCCESSIVE DERIVATIVE VALUES
+
+T^(1) = 2.9795137120
+T^(2) = -0.2979513712
+T^(3) = 0.0297951371
+T^(4) = -0.0029795137
+
+TAYLOR SERIES TERMS
+
+Term 1 = 2.979513712027
+Term 2 = -0.148975685601
+Term 3 = 0.004965856187
+Term 4 = -0.000124146405
+
+Total Increment = 2.835379736208
+
+TAYLOR APPROXIMATION
+T(next) = 50.2048628797 + 2.835379736208
+T(next) = 53.0402426159
+
+ANALYTICAL SOLUTION
+T(next) = 53.0402621530
+
+ERROR ANALYSIS
+Absolute Error = 0.000019537032
+Relative Error = 0.00003683%
+
+=================================================================
+STEP 9
+=================================================================
+
+Current Time = 7.00000000
+Next Time = 9.00000000
+Step Size h = 1.00000000
+Previous Temperature = 53.0402426159
+
+SUCCESSIVE DERIVATIVE VALUES
+
+T^(1) = 2.6959757384
+T^(2) = -0.2695975738
+T^(3) = 0.0269597574
+T^(4) = -0.0026959757
+
+TAYLOR SERIES TERMS
+
+Term 1 = 2.695975738407
+Term 2 = -0.134798786920
+Term 3 = 0.004493292897
+Term 4 = -0.000112332322
+
+Total Increment = 2.565557912061
+
+TAYLOR APPROXIMATION
+T(next) = 53.0402426159 + 2.565557912061
+T(next) = 55.6058005280
+
+ANALYTICAL SOLUTION
+T(next) = 55.6058204156
+
+ERROR ANALYSIS
+Absolute Error = 0.000019887569
+Relative Error = 0.00003577%
+
+=================================================================
+STEP 10
+=================================================================
+
+Current Time = 8.00000000
+Next Time = 10.00000000
+Step Size h = 1.00000000
+Previous Temperature = 55.6058005280
+
+SUCCESSIVE DERIVATIVE VALUES
+
+T^(1) = 2.4394199472
+T^(2) = -0.2439419947
+T^(3) = 0.0243941995
+T^(4) = -0.0024394199
+
+TAYLOR SERIES TERMS
+
+Term 1 = 2.439419947200
+Term 2 = -0.121970997360
+Term 3 = 0.004065699912
+Term 4 = -0.000101642498
+
+Total Increment = 2.321413007255
+
+TAYLOR APPROXIMATION
+T(next) = 55.6058005280 + 2.321413007255
+T(next) = 57.9272135353
+
+ANALYTICAL SOLUTION
+T(next) = 57.9272335297
+
+ERROR ANALYSIS
+Absolute Error = 0.000019994463
+Relative Error = 0.00003452%
+

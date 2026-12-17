@@ -1,0 +1,7 @@
+Heating simulation
+ODE: dT/dt = -k(T - Ta)
+
+Derivative 1: 8.0 - 0.1*T
+Derivative 2: 0.01*T - 0.8
+Derivative 3: 0.08 - 0.001*T
+Derivative 4: 0.0001*T - 0.008
